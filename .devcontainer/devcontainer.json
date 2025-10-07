@@ -1,0 +1,9 @@
+{
+    "name":"nlp-container",
+    "build": {
+        "dockerfile":"./Dockerfile"
+    },
+    // "mounts": [
+    //     "source=/Users/pbrune/.ollama,target=/usr/share/ollama/.ollama,type=bind,consistency=cached"
+    // ]
+}
